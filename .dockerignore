@@ -1,0 +1,11 @@
+.venv
+.idea
+__pycache__
+*.pyc
+.env
+.git
+.gitignore
+*.sqlite3
+docker-compose.yml
+Dockerfile
+#добавить сюда данные по редису связанные с кэшированием айдишников клиентов и также  по sql данные которые связаны
